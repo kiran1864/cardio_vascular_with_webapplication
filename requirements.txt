@@ -1,6 +1,6 @@
 streamlit
 pymysql
-opencv-python
+opencv-python-headless
 numpy
 scipy
 scikit-learn
@@ -9,3 +9,4 @@ joblib
 werkzeug
 pandas
 matplotlib
+certifi
