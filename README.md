@@ -18,9 +18,8 @@ Upload a picture of an ECG (heart tracing) and the app tells you which of 4 hear
 6. [The database (user login)](#6-the-database-user-login)
 7. [Putting the app online (Streamlit Cloud)](#7-putting-the-app-online-streamlit-cloud)
 8. [Troubleshooting common errors](#8-troubleshooting-common-errors)
-9. [Limitations (please read)](#9-limitations-please-read)
-10. [Glossary of terms](#10-glossary-of-terms)
-11. [FAQ](#11-faq)
+9. [Glossary of terms](#10-glossary-of-terms)
+10. [FAQ](#11-faq)
 
 ---
 
@@ -317,21 +316,7 @@ First rule: **on Streamlit Cloud the error shown on screen is hidden for securit
 | "This does not look like an ECG image" | The image failed the ECG check. | Upload a clear ECG image. If real ECGs are rejected, rebuild the check with a larger `MARGIN` in `build_ecg_check.py`. |
 
 ---
-
-## 9. Limitations (please read)
-
-Being honest about what this project **cannot** do:
-
-1. **Not a medical tool.** It is a learning project. Do not rely on it for health decisions.
-2. **Simple features.** The model looks at overall image statistics, not the real shape of heart waves (such as Q waves, ST segment or P waves). So the "Reason" text in the app is a *general description of the class*, not something the model actually measured in your image.
-3. **Accuracy may look better than it is.** One patient can have 12 images (one per lead). If images from the same patient land in both training and testing, the score is inflated. A patient-wise split would give a more honest number.
-4. **Confidence ≠ correctness.** A "95% confident" answer can still be wrong.
-5. **Image quality matters.** Photos taken at an angle, with shadows, or of a different ECG format may give poor results.
-6. **Only 4 classes.** Any condition outside those four will be forced into one of them.
-
----
-
-## 10. Glossary of terms
+## 9. Glossary of terms
 
 | Term | Simple meaning |
 |---|---|
@@ -355,7 +340,7 @@ Being honest about what this project **cannot** do:
 
 ---
 
-## 11. FAQ
+## 10. FAQ
 
 **Do I need to know machine learning to run it?**
 No. Follow section 5 step by step.
