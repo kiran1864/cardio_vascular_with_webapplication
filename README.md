@@ -43,7 +43,7 @@ The result is wrapped in a **website** (built with Streamlit) so anyone can log 
 
 ## 2. What can it detect?
 
-| Class | Plain-English meaning |
+| Class | meaning |
 |---|---|
 | **Normal** | The heart tracing looks healthy. |
 | **Myocardial Infarction (MI)** | A heart attack. Part of the heart muscle is not getting blood. |
